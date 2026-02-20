@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Clear Desk Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="Clear Desk Solutions">
+                <span>Clear Desk Solutions</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="fade-in">Get in Touch</h1>
+            <p class="fade-in">Let's discuss how Clear Desk Solutions can help your business</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-container">
+        <!-- Contact Form -->
+        <div class="contact-form scroll-fade">
+            <h2>Send Me a Message</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Your Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                
+                <div class="form-group">
+                    <label for="service">Service Interested In</label>
+                    <select id="service" name="service">
+                        <option value="">Select a service...</option>
+                        <option value="social-media">Social Media Management</option>
+                        <option value="inbox">Inbox Management</option>
+                        <option value="scheduling">Scheduling</option>
+                        <option value="follow-up">Customer Follow-Up</option>
+                        <option value="bookkeeping">Bookkeeping</option>
+                        <option value="workspace">Workspace Organization</option>
+                        <option value="declutter">Office Decluttering</option>
+                        <option value="productivity">Productivity Consulting</option>
+                        <option value="digital">Digital File Organization</option>
+                        <option value="multiple">Multiple Services</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Tell Me About Your Needs *</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Send Message</button>
+                <p class="form-note" style="margin-top: 1rem; font-size: 0.9rem; color: #999;">
+                    📝 Note: This is a demo form. To make it functional, you'll need to connect it to a form service like Formspree or Netlify Forms.
+                </p>
+            </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <div class="info-card scroll-fade">
+                <h3>📧 Email</h3>
+                <p><a href="mailto:paigembrown@live.com" style="color: white; text-decoration: underline;">paigembrown@live.com</a></p>
+                <p style="opacity: 0.8; margin-top: 1rem;">I typically respond within 24 hours</p>
+            </div>
+
+            <div class="info-card scroll-fade">
+                <h3>📱 Phone</h3>
+                <p><a href="tel:615-609-6894" style="color: white; text-decoration: underline;">615-609-6894</a></p>
+                <p style="opacity: 0.8; margin-top: 1rem;">Call or text Monday-Friday, 9AM-5PM CST</p>
+            </div>
+
+            <div class="qr-code-section scroll-fade">
+                <h3>📲 Save My Contact</h3>
+                <p>Scan to add me to your phone</p>
+                <div id="contactQR"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title scroll-fade">Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item scroll-fade">
+                    <h3>How do I get started?</h3>
+                    <p>Simply fill out the contact form or give me a call. We'll schedule a free consultation to discuss your needs and create a custom plan.</p>
+                </div>
+
+                <div class="faq-item scroll-fade">
+                    <h3>What are your rates?</h3>
+                    <p>I offer flexible pricing based on your specific needs - hourly rates, monthly retainers, or project-based pricing. Contact me for a custom quote.</p>
+                </div>
+
+                <div class="faq-item scroll-fade">
+                    <h3>How quickly can you start?</h3>
+                    <p>Depending on my current capacity, I can typically onboard new clients within 1-2 weeks.</p>
+                </div>
+
+                <div class="faq-item scroll-fade">
+                    <h3>Do you work remotely?</h3>
+                    <p>Yes! Most services are provided remotely. For workspace organization, I can work on-site in the Nashville area or provide virtual consulting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content scroll-fade">
+                <h2>Ready to Reclaim Your Time?</h2>
+                <p>Let's have a conversation about how I can help</p>
+                <a href="mailto:paigembrown@live.com" class="btn btn-primary btn-large">Email Me Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Clear Desk Solutions</h3>
+                    <p>Virtual assistance for entrepreneurs who value their time</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: paigembrown@live.com</p>
+                    <p>Phone: 615-609-6894</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Clear Desk Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Generate QR Code for contact
+        document.addEventListener('DOMContentLoaded', function() {
+            var vCardData = `BEGIN:VCARD
+VERSION:3.0
+FN:Paige Brown
+TEL:6156096894
+EMAIL:paigembrown@live.com
+ORG:Clear Desk Solutions
+END:VCARD`;
+            
+            new QRCode(document.getElementById("contactQR"), {
+                text: vCardData,
+                width: 150,
+                height: 150,
+                colorDark: "#5b6b4f",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
+            });
+        });
+
+        // Basic form handling (demo only)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('This is a demo form. To make it functional, connect it to a form service like Formspree, Netlify Forms, or EmailJS!');
+        });
+    </script>
+</body>
+</html>
